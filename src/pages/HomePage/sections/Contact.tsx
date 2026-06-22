@@ -11,7 +11,7 @@ export default function ContactSection(): React.JSX.Element {
         <SectionErrorBoundary name="contact">
               <ContactCta
           tag="Ready to Start?"
-          text="Get in touch for custom orders, quotes, or to visit our showroom. P.O. Box 11484-00400."
+          text="Get in touch for custom orders, quotes, or to visit our showroom. ."
           primaryButton={{
             text: "Contact Us Now",
             href: "mailto:hello@cometpaints.com",
