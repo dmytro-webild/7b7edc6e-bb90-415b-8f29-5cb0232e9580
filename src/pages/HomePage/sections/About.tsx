@@ -10,7 +10,7 @@ export default function AboutSection(): React.JSX.Element {
     <div id="about" data-section="about">
         <SectionErrorBoundary name="about">
               <AboutText
-        title="Since 2006, Comet Paints and Allied Products has been serving the comunity with high-performance paint solutions and expert advice for every renovation project."
+        title="Since 1985, Comet Paints and Allied Products has been serving the comunity with high-performance paint solutions and expert advice for every renovation project."
       />
         </SectionErrorBoundary>
       </div>
