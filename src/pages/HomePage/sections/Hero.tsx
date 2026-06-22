@@ -10,9 +10,9 @@ export default function HeroSection(): React.JSX.Element {
     <div id="hero" data-section="hero">
         <SectionErrorBoundary name="hero">
               <HeroBillboardCarousel
-        tag="Your Project, Our Paint"
+        tag="Since 2006 | Your Project, Our Paint"
         title="Comet Paints and Allied Products"
-        description="Transform your space with our premium selection of paints, primers, and essential professional tools."
+        description="Transform your space with our premium selection of paints, primers, and essential professional tools. Tel: 0722521764"
         primaryButton={{
             text: "Browse Products",
             href: "#products",
