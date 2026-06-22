@@ -43,7 +43,7 @@ export default function Layout() {
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarFloating
-      logo="ColorPro Supplies"
+      logo="Comet Paints and Allied Products"
       ctaButton={{
         text: "Order Now",
         href: "#contact",
@@ -55,8 +55,8 @@ export default function Layout() {
       </main>
       <SectionErrorBoundary name="footer">
         <FooterMinimal
-      brand="ColorPro Supplies"
-      copyright="© 2024 ColorPro Supplies. All rights reserved."
+      brand="Comet Paints and Allied Products"
+      copyright="© 2024 Comet Paints and Allied Products. All rights reserved."
       socialLinks={[
         {
           icon: Instagram,
