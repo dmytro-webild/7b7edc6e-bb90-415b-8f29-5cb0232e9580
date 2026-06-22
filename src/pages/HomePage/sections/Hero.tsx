@@ -12,7 +12,7 @@ export default function HeroSection(): React.JSX.Element {
               <HeroBillboardCarousel
         tag="Since 2006 | Your Project, Our Paint"
         title="Comet Paints and Allied Products"
-        description="Transform your space with our premium selection of paints, primers, and essential professional tools. Tel: 0722521764"
+        description="Transform your space with our premium selection of paints, primers, and essential professional tools."
         primaryButton={{
             text: "Browse Products",
             href: "#products",
