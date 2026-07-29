@@ -20,7 +20,8 @@ export default function FaqSection(): React.JSX.Element {
             },
             {
               question: "Do you offer delivery?",
-              answer: "Yes! We offer local delivery for all orders over $300 within a 20-mile radius.",
+              answer: "Yes! We offer local delivery for all orders.
+",
             },
             {
               question: "Can I color match?",
