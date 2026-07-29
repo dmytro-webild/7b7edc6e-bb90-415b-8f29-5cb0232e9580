@@ -16,7 +16,7 @@ export default function FaqSection(): React.JSX.Element {
           items={[
             {
               question: "Where are you located?",
-              answer: "We are located at 123 Paint Street, Design District. Our shop is open Monday-Saturday from 8am to 6pm.",
+              answer: "We are located at Cardinal Otunga Rd, behind Equity Bank. Our shop is open Monday-Saturday from 8am to 5pm.",
             },
             {
               question: "Do you offer delivery?",
