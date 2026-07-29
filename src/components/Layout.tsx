@@ -53,7 +53,7 @@ export default function Layout() {
       <SectionErrorBoundary name="footer">
         <FooterMinimal
           brand="Comet Paints and Allied Products"
-          copyright="© 2006-2024 Comet Paints and Allied Products. All rights reserved."
+          copyright="© 2007-2024 Comet Paints and Allied Products. All rights reserved."
           socialLinks={[
             {
               icon: Instagram,
