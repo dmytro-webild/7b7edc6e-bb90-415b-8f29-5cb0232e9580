@@ -14,13 +14,8 @@ export default function SocialProofSection(): React.JSX.Element {
           title="Industry Partners"
           description="We source the best quality materials from world-class manufacturers."
           names={[
-            "Benjamin Moore",
-            "Sherwin-Williams",
-            "Behr",
-            "PPG",
-            "Valspar",
-            "Glidden",
-            "Kilz",
+            "Synresins Limited",
+            "Nevira Minerals",
           ]}
         />
         </SectionErrorBoundary>
