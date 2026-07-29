@@ -14,11 +14,11 @@ export default function ContactSection(): React.JSX.Element {
           text="Get in touch for custom orders, quotes, or to visit our showroom. ."
           primaryButton={{
             text: "Contact Us Now",
-            href: "mailto:hello@cometpaints.com",
+            href: "mailto:comet.paints@gmail.com",
           }}
           secondaryButton={{
-            text: "Call Shop",
-            href: "tel:+1234567890",
+            text: "+254 722 521764",
+            href: "tel:+254722521764",
           }}
         />
         </SectionErrorBoundary>
